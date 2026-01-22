@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Contact Us - Bindhyachal Academy, Ranchi</title>
+    <meta name="description" content="Contact Bindhyachal Academy, Ranchi for admissions, queries, or visit our campus in Lalpur, Ranchi.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ============================================
+           BINDHYACHAL ACADEMY - MOBILE FIRST CONTACT PAGE
+           ============================================ */
+        
+        /* RESET & BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background: #fff;
+            overflow-x: hidden;
+            width: 100%;
+        }
+        
+        /* CONTAINER */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-align: center;
+            min-height: 50px;
+            min-width: 140px;
+            gap: 8px;
+        }
+        
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: #2563eb;
+            border: 2px solid #2563eb;
+        }
+        
+        .btn-secondary:hover {
+            background: #2563eb;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .btn-block {
+            display: flex;
+            width: 100%;
+            justify-content: center;
+        }
+        
+        /* HEADER */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            padding: 15px 0;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 900;
+            font-size: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .logo-text h1 {
+            font-size: 18px;
+            color: #1e293b;
+            margin: 0;
+            line-height: 1.2;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .logo-text p {
+            font-size: 12px;
+            color: #64748b;
+            margin: 0;
+        }
+        
+        /* MOBILE HAMBURGER MENU */
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: #1e293b;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+        
+        .nav-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 280px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 20px rgba(0,0,0,0.1);
+            padding: 80px 30px 30px;
+            transition: right 0.3s ease;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            list-style: none;
+        }
+        
+        .nav-menu.active {
+            right: 0;
+        }
+        
+        .nav-link {
+            color: #475569;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            padding: 12px 0;
+            display: block;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        
+        .nav-link.active {
+            color: #2563eb;
+            font-weight: 600;
+        }
+        
+        .nav-cta {
+            margin-top: 20px;
+            width: 100%;
+        }
+        
+        /* HERO SECTION */
+        .page-hero {
+            padding: 100px 0 50px;
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+            text-align: center;
+            color: white;
+            margin-top: 75px;
+        }
+        
+        .page-hero-content h1 {
+            font-size: 32px;
+            color: white;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .page-hero-content p {
+            font-size: 16px;
+            opacity: 0.9;
+            margin-bottom: 0;
+        }
+        
+        .highlight {
+            color: #fbbf24;
+        }
+        
+        /* SECTIONS */
+        .section {
+            padding: 60px 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .section-subtitle {
+            color: #64748b;
+            font-size: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* CONTACT GRID - MOBILE FIRST */
+        .contact-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        
+        /* CONTACT DETAILS CARD */
+        .contact-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        
+        .mobile-contact-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .mobile-contact-header h2 {
+            font-size: 24px;
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .mobile-contact-header p {
+            color: #64748b;
+        }
+        
+        /* CONTACT METHODS */
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .contact-method {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 25px 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .contact-method:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .method-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .method-content h3 {
+            font-size: 18px;
+            color: #1e293b;
+            margin-bottom: 8px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .method-content p {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        
+        /* CONTACT BUTTONS */
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            min-height: 44px;
+            min-width: 160px;
+            margin-top: 10px;
+        }
+        
+        .btn-call {
+            background: #2563eb;
+            color: white;
+            border: none;
+        }
+        
+        .btn-call:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+        
+        .btn-email {
+            background: white;
+            color: #2563eb;
+            border: 2px solid #2563eb;
+        }
+        
+        .btn-email:hover {
+            background: #2563eb;
+            color: white;
+        }
+        
+        /* EMERGENCY CONTACT */
+        .emergency-contact {
+            background: linear-gradient(135deg, #ef4444, #f87171);
+            color: white;
+            padding: 25px;
+            border-radius: 16px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .emergency-contact h3 {
+            color: white;
+            font-size: 20px;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .emergency-contact p {
+            opacity: 0.9;
+            margin-bottom: 15px;
+        }
+        
+        .emergency-number {
+            font-size: 24px;
+            font-weight: 900;
+            display: block;
+            margin: 15px 0;
+            letter-spacing: 1px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        /* SOCIAL MEDIA */
+        .contact-social {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            width: 45px;
+            height: 45px;
+            background: #f1f5f9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #475569;
+            font-size: 18px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            background: #2563eb;
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        /* CONTACT FORM */
+        .contact-form-container {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        
+        .contact-form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .contact-form-header h2 {
+            font-size: 24px;
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .contact-form-header p {
+            color: #64748b;
+        }
+        
+        /* FORM STYLES */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #475569;
+            font-size: 14px;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            background: #f8fafc;
+            transition: all 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .form-note {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #64748b;
+            text-align: center;
+        }
+        
+        .form-note p {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        /* MAP SECTION */
+        .map-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .map {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            height: 300px;
+        }
+        
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .map-info {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        
+        .map-info h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .directions {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .direction {
+            text-align: center;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+        
+        .direction:hover {
+            transform: translateY(-3px);
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .direction h4 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .direction i {
+            color: #2563eb;
+            font-size: 20px;
+        }
+        
+        .direction p {
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .direction-actions {
+            text-align: center;
+            margin-top: 25px;
+        }
+        
+        /* FAQ SECTION */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .faq-question {
+            width: 100%;
+            padding: 20px;
+            background: white;
+            border: none;
+            text-align: left;
+            font-weight: 600;
+            font-size: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .faq-question:hover {
+            background: #f8fafc;
+        }
+        
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-question.active i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        .faq-answer.active {
+            padding: 20px;
+            max-height: 500px;
+        }
+        
+        .faq-answer p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        
+        /* QUICK CONTACT ACTIONS */
+        .quick-contact-actions {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .quick-contact-actions h3 {
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .action-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        /* FOOTER */
+        .footer {
+            background: #0f172a;
+            color: white;
+            padding: 50px 0 30px;
+        }
+        
+        .footer h3, .footer h4 {
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .footer-about {
+            color: rgba(255, 255, 255, 0.8);
+            margin: 15px 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .footer-logo .logo-icon {
+            width: 40px;
+            height: 40px;
+            font-size: 18px;
+        }
+        
+        .footer-logo .logo-text h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .footer-logo .logo-text p {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .footer-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-links, .footer-contact {
+            list-style: none;
+        }
+        
+        .footer-links li, .footer-contact li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 14px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .footer-contact li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .footer-contact i {
+            color: #60a5fa;
+            margin-top: 3px;
+            flex-shrink: 0;
+            width: 16px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+        }
+        
+        .footer-bottom p {
+            margin-bottom: 10px;
+        }
+        
+        .footer-bottom i {
+            color: #ef4444;
+        }
+        
+        /* FLOATING ACTION BUTTONS */
+        .floating-btns {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .floating-btn {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            position: relative;
+        }
+        
+        .floating-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+        }
+        
+        .call-btn {
+            background: #2563eb;
+        }
+        
+        /* SCROLL TO TOP */
+        .scroll-top {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            width: 50px;
+            height: 50px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+        
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        
+        .scroll-top:hover {
+            background: #1d4ed8;
+            transform: translateY(-5px) scale(1.1);
+        }
+        
+        /* FORM ALERTS */
+        .form-alert {
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+        }
+        
+        .form-alert.success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+        }
+        
+        .form-alert.error {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+        
+        /* ANIMATIONS */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-up {
+            animation: fadeUp 0.8s ease forwards;
+        }
+        
+        /* RESPONSIVE BREAKPOINTS */
+        /* Tablet: 768px and up */
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 30px;
+            }
+            
+            .page-hero-content h1 {
+                font-size: 40px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+            
+            .contact-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+            
+            .mobile-contact-header {
+                display: none;
+            }
+            
+            .contact-card h2 {
+                display: block;
+                font-size: 28px;
+                margin-bottom: 15px;
+                text-align: left;
+            }
+            
+            .contact-card > p {
+                display: block;
+                text-align: left;
+                color: #64748b;
+                margin-bottom: 30px;
+            }
+            
+            .contact-method {
+                flex-direction: row;
+                text-align: left;
+                align-items: flex-start;
+                padding: 25px;
+            }
+            
+            .method-icon {
+                margin-right: 20px;
+                margin-bottom: 0;
+                flex-shrink: 0;
+            }
+            
+            .method-content {
+                text-align: left;
+            }
+            
+            .contact-btn {
+                align-self: flex-start;
+            }
+            
+            .action-buttons {
+                flex-direction: row;
+                justify-content: center;
+            }
+            
+            .footer-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 40px;
+            }
+            
+            .directions {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            .nav-menu {
+                position: static;
+                width: auto;
+                height: auto;
+                background: none;
+                box-shadow: none;
+                padding: 0;
+                flex-direction: row;
+                gap: 25px;
+            }
+            
+            .nav-link {
+                padding: 0;
+                border: none;
+                font-size: 15px;
+            }
+            
+            .nav-cta {
+                margin-top: 0;
+                width: auto;
+            }
+            
+            .hamburger {
+                display: none;
+            }
+            
+            .map-container {
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                gap: 40px;
+            }
+        }
+        
+        /* Desktop: 1024px and up */
+        @media (min-width: 1024px) {
+            .container {
+                padding: 0 40px;
+            }
+            
+            .footer-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .directions {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .page-hero {
+                padding: 120px 0 60px;
+            }
+            
+            .section {
+                padding: 80px 0;
+            }
+        }
+        
+        /* Prevent iOS zoom on form inputs */
+        @media (max-width: 768px) {
+            input, select, textarea {
+                font-size: 16px !important;
+            }
+        }
+        
+        /* Touch device improvements */
+        @media (hover: none) and (pointer: coarse) {
+            .btn, .contact-btn, .contact-method, .direction, .faq-question {
+                min-height: 48px;
+            }
+            
+            .contact-method:active {
+                transform: scale(0.98);
+            }
+            
+            .direction:active {
+                transform: scale(0.98);
+            }
+        }
+        
+        /* Hide desktop contact header on mobile */
+        @media (max-width: 767px) {
+            .contact-card h2 {
+                display: none;
+            }
+            
+            .contact-card > p {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Action Buttons -->
+    <div class="floating-btns">
+        <a href="tel:+917654321098" class="floating-btn call-btn" title="Call Now">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/917654321098?text=Hi%20Bindhyachal%20Academy,%20I%20want%20to%20know%20more%20about%20your%20courses" target="_blank" class="floating-btn whatsapp-btn" title="WhatsApp Us">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">BA</div>
+                    <div class="logo-text">
+                        <h1>Bindhyachal Academy</h1>
+                        <p>Ranchi, Jharkhand</p>
+                    </div>
+                </a>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="admission.html" class="nav-link">Admission</a></li>
+                    <li><a href="scholarship.html" class="nav-link">Scholarship</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    <li><a href="admission.html#enroll" class="btn btn-primary nav-cta">Enroll Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content animate-fade-up">
+                <h1>Contact <span class="highlight">Us</span></h1>
+                <p>Get in touch with Bindhyachal Academy, Ranchi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="section contact-info">
+        <div class="container">
+            <!-- Mobile-only header -->
+            <div class="mobile-contact-header">
+                <h2>Get in <span class="highlight">Touch</span></h2>
+                <p>We're here to help you with admissions, course details, or any other queries.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Details Card -->
+                <div class="contact-card">
+                    <h2>Get in <span class="highlight">Touch</span></h2>
+                    <p>We're here to help you with admissions, course details, or any other queries. Reach out to us through any of the following channels.</p>
+                    
+                    <div class="contact-methods">
+                        <!-- Address -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Visit Our Campus</h3>
+                                <p>Bindhyachal Academy, Near Lalpur Police Station, Lalpur, Ranchi, Jharkhand - 834001</p>
+                                <a href="https://maps.google.com/?q=Bindhyachal+Academy+Lalpur+Ranchi" target="_blank" class="contact-btn btn-email">View on Map</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Call Us</h3>
+                                <p>+91 76543 21098 (Office)</p>
+                                <p>+91 98765 43210 (Admissions)</p>
+                                <a href="tel:+917654321098" class="contact-btn btn-call">Call Now</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Email Us</h3>
+                                <p>info@bindhyachalacademy.com</p>
+                                <p>admissions@bindhyachalacademy.com</p>
+                                <a href="mailto:info@bindhyachalacademy.com" class="contact-btn btn-email">Send Email</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Hours -->
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Working Hours</h3>
+                                <p><strong>Mon-Sat:</strong> 8:00 AM - 8:00 PM</p>
+                                <p><strong>Sunday:</strong> 10:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Emergency Contact -->
+                    <div class="emergency-contact">
+                        <h3><i class="fas fa-phone-alt"></i> Emergency Contact</h3>
+                        <p>For urgent admissions or after-hours queries</p>
+                        <span class="emergency-number">+91 98765 43210</span>
+                        <a href="tel:+919876543210" class="btn btn-secondary">Call Now</a>
+                    </div>
+                    
+                    <!-- Social Media -->
+                    <div class="contact-social">
+                        <h3>Follow Us</h3>
+                        <p>Stay updated with our latest news and announcements</p>
+                        <div class="social-icons">
+                            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="contact-form-header">
+                        <h2>Send us a <span class="highlight">Message</span></h2>
+                        <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                    </div>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Full Name *</label>
+                            <input type="text" id="contactName" name="name" placeholder="Your Full Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactPhone" class="form-label">Mobile Number *</label>
+                            <input type="tel" id="contactPhone" name="phone" placeholder="10-digit mobile number" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Email Address *</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="Your email address" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject" class="form-label">Subject *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="" disabled selected>Select your query</option>
+                                <option value="admission">Admission Inquiry</option>
+                                <option value="course">Course Details</option>
+                                <option value="fee">Fee Structure</option>
+                                <option value="scholarship">Scholarship Test</option>
+                                <option value="demo">Demo Class Booking</option>
+                                <option value="other">Other Query</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage" class="form-label">Message *</label>
+                            <textarea id="contactMessage" name="message" placeholder="Please describe your query in detail..." rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </div>
+                        
+                        <div class="form-note">
+                            <p><i class="fas fa-info-circle"></i> Fields marked with * are required</p>
+                            <p><i class="fas fa-shield-alt"></i> Your information is secure with us</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title">Our <span class="highlight">Location</span></h2>
+                <p class="section-subtitle">Visit our campus in the heart of Ranchi</p>
+            </div>
+            
+            <div class="map-container">
+                <!-- Google Map -->
+                <div class="map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.5792426864065!2d85.3268896!3d23.3434646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e1e8a3d5c3a5%3A0x5c5c5c5c5c5c5c5c!2sLalpur%2C%20Ranchi%2C%20Jharkhand%20834001!5e0!3m2!1sen!2sin!4v1681234567890!5m2!1sen!2sin" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Bindhyachal Academy Location">
+                    </iframe>
+                </div>
+                
+                <!-- Directions -->
+                <div class="map-info">
+                    <h3>How to Reach Us</h3>
+                    <div class="directions">
+                        <div class="direction">
+                            <h4><i class="fas fa-bus"></i> By Bus</h4>
+                            <p>Take any bus going to Lalpur and get down at Lalpur Police Station. We're located just 100 meters from there.</p>
+                        </div>
+                        
+                        <div class="direction">
+                            <h4><i class="fas fa-train"></i> By Train</h4>
+                            <p>From Ranchi Railway Station, take an auto or taxi to Lalpur (approx. 4 km, 15 minutes).</p>
+                        </div>
+                        
+                        <div class="direction">
+                            <h4><i class="fas fa-car"></i> By Car/Taxi</h4>
+                            <p>We're located on the main road in Lalpur, easily accessible from all parts of Ranchi via GPS navigation.</p>
+                        </div>
+                        
+                        <div class="direction">
+                            <h4><i class="fas fa-parking"></i> Parking Facility</h4>
+                            <p>Ample parking space available for cars and two-wheelers within the campus premises.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="direction-actions">
+                        <a href="https://maps.google.com/?q=Bindhyachal+Academy+Lalpur+Ranchi" target="_blank" class="btn btn-secondary">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq">
+        <div class="container">
+            <div class="section-header animate-fade-up">
+                <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+                <p class="section-subtitle">Quick answers to common queries</p>
+            </div>
+            
+            <div class="faq-container">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What are the admission dates for the new academic session?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Admissions for the new academic session start in March and continue till May. However, we accept admissions throughout the year based on seat availability. Early enrollment is recommended to secure your seat in the preferred batch.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer demo classes before admission?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer 7 days of free demo classes for all courses. This allows students to experience our teaching methodology and decide if Bindhyachal Academy is the right fit for them.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the batch size at Bindhyachal Academy?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We maintain a maximum of 20 students per batch to ensure personalized attention and better teacher-student interaction.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How can I apply for scholarship?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Scholarship tests are conducted on the first Sunday of every month. You can register through our website, by calling our admission helpline, or by visiting our campus.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Contact Actions -->
+            <div class="quick-contact-actions">
+                <h3>Still have questions?</h3>
+                <p>Contact us directly for personalized assistance</p>
+                <div class="action-buttons">
+                    <a href="tel:+917654321098" class="btn btn-primary">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/917654321098" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="mailto:info@bindhyachalacademy.com" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Email Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Academy Info -->
+                <div>
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">BA</div>
+                        <div class="logo-text">
+                            <h3>Bindhyachal Academy</h3>
+                            <p>Ranchi, Jharkhand</p>
+                        </div>
+                    </a>
+                    <p class="footer-about">Premier coaching institute in Ranchi providing quality education for Classes VI-XII, IIT-JEE, NEET, and AIIMS.</p>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="scholarship.html">Scholarship</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Bindhyachal Academy, Lalpur, Ranchi, Jharkhand - 834001</li>
+                        <li><i class="fas fa-phone"></i> +91 76543 21098</li>
+                        <li><i class="fas fa-envelope"></i> info@bindhyachalacademy.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bindhyachal Academy, Ranchi. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for students' success</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== MOBILE-FIRST JAVASCRIPT =====
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            // 1. MOBILE MENU TOGGLE
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('navMenu');
+            
+            if (hamburger && navMenu) {
+                hamburger.addEventListener('click', function() {
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                    document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+                });
+                
+                // Close menu when clicking links
+                const navLinks = document.querySelectorAll('.nav-link');
+                navLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                        document.body.style.overflow = '';
+                    });
+                });
+                
+                // Close menu when clicking outside
+                document.addEventListener('click', function(e) {
+                    if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                        document.body.style.overflow = '';
+                    }
+                });
+            }
+            
+            // 2. STICKY HEADER
+            const header = document.querySelector('.header');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+            
+            // 3. SCROLL TO TOP
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (scrollTopBtn) {
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > 300) {
+                        scrollTopBtn.classList.add('visible');
+                    } else {
+                        scrollTopBtn.classList.remove('visible');
+                    }
+                });
+                
+                scrollTopBtn.addEventListener('click', function() {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+            
+            // 4. CONTACT FORM VALIDATION
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form elements
+                    const name = document.getElementById('contactName');
+                    const phone = document.getElementById('contactPhone');
+                    const email = document.getElementById('contactEmail');
+                    const subject = document.getElementById('contactSubject');
+                    const message = document.getElementById('contactMessage');
+                    
+                    let isValid = true;
+                    
+                    // Reset styles
+                    [name, phone, email, subject, message].forEach(field => {
+                        field.style.borderColor = '#e2e8f0';
+                    });
+                    
+                    // Remove existing alerts
+                    const existingAlert = contactForm.querySelector('.form-alert');
+                    if (existingAlert) {
+                        existingAlert.remove();
+                    }
+                    
+                    // Validate name
+                    if (!name.value.trim()) {
+                        name.style.borderColor = '#ef4444';
+                        isValid = false;
+                    }
+                    
+                    // Validate phone
+                    const phoneRegex = /^[6-9]\d{9}$/;
+                    const phoneDigits = phone.value.replace(/\D/g, '');
+                    if (!phoneRegex.test(phoneDigits)) {
+                        phone.style.borderColor = '#ef4444';
+                        isValid = false;
+                    }
+                    
+                    // Validate email
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email.value)) {
+                        email.style.borderColor = '#ef4444';
+                        isValid = false;
+                    }
+                    
+                    // Validate subject
+                    if (!subject.value) {
+                        subject.style.borderColor = '#ef4444';
+                        isValid = false;
+                    }
+                    
+                    // Validate message
+                    if (!message.value.trim()) {
+                        message.style.borderColor = '#ef4444';
+                        isValid = false;
+                    }
+                    
+                    if (isValid) {
+                        showFormMessage('success', 'Thank you! We will contact you within 24 hours.');
+                        
+                        // Reset form
+                        setTimeout(() => {
+                            contactForm.reset();
+                        }, 1000);
+                    } else {
+                        showFormMessage('error', 'Please fill all fields correctly.');
+                    }
+                });
+            }
+            
+            // Show form message
+            function showFormMessage(type, text) {
+                const alertDiv = document.createElement('div');
+                alertDiv.className = `form-alert ${type}`;
+                alertDiv.innerHTML = `
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                    <span>${text}</span>
+                `;
+                
+                contactForm.insertBefore(alertDiv, contactForm.firstChild);
+                
+                // Remove after 5 seconds
+                setTimeout(() => {
+                    alertDiv.remove();
+                }, 5000);
+            }
+            
+            // 5. FAQ ACCORDION
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    // Toggle active class
+                    this.classList.toggle('active');
+                    
+                    // Toggle answer
+                    const answer = this.nextElementSibling;
+                    if (answer.classList.contains('active')) {
+                        answer.classList.remove('active');
+                        answer.style.maxHeight = null;
+                    } else {
+                        answer.classList.add('active');
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                    }
+                    
+                    // Close other FAQs
+                    faqQuestions.forEach(otherQ => {
+                        if (otherQ !== this && otherQ.classList.contains('active')) {
+                            otherQ.classList.remove('active');
+                            const otherAnswer = otherQ.nextElementSibling;
+                            otherAnswer.classList.remove('active');
+                            otherAnswer.style.maxHeight = null;
+                        }
+                    });
+                });
+            });
+            
+            // 6. MOBILE TOUCH IMPROVEMENTS
+            if ('ontouchstart' in window) {
+                // Better touch targets
+                document.querySelectorAll('.btn, .contact-btn, .contact-method, .direction, .faq-question').forEach(el => {
+                    el.style.minHeight = '48px';
+                });
+                
+                // Touch feedback
+                const touchElements = document.querySelectorAll('.contact-method, .direction');
+                touchElements.forEach(el => {
+                    el.addEventListener('touchstart', function() {
+                        this.style.transform = 'scale(0.98)';
+                    });
+                    
+                    el.addEventListener('touchend', function() {
+                        this.style.transform = '';
+                    });
+                });
+            }
+            
+            // 7. FORM INPUT FOCUS FOR MOBILE
+            const formInputs = document.querySelectorAll('input, textarea, select');
+            formInputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    if (window.innerWidth <= 768) {
+                        setTimeout(() => {
+                            this.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'center'
+                            });
+                        }, 300);
+                    }
+                });
+            });
+            
+            // 8. FLOATING BUTTONS HIDE/SHOW ON SCROLL
+            const floatingBtns = document.querySelector('.floating-btns');
+            if (floatingBtns) {
+                let lastScrollTop = 0;
+                window.addEventListener('scroll', function() {
+                    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                    
+                    if (scrollTop > lastScrollTop && scrollTop > 200) {
+                        floatingBtns.style.transform = 'translateY(100px)';
+                        floatingBtns.style.opacity = '0';
+                    } else {
+                        floatingBtns.style.transform = 'translateY(0)';
+                        floatingBtns.style.opacity = '1';
+                    }
+                    
+                    lastScrollTop = scrollTop;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

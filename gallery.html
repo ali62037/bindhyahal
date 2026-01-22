@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Bindhyachal Academy, Ranchi</title>
+    <meta name="description" content="View photos of our campus, classrooms, students, events, and achievements at Bindhyachal Academy, Ranchi.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- Floating Action Buttons -->
+    <div class="floating-btns">
+        <a href="tel:+917654321098" class="floating-btn call-btn" title="Call Now">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/917654321098?text=Hi%20Bindhyachal%20Academy,%20I%20want%20to%20know%20more%20about%20your%20courses" target="_blank" class="floating-btn whatsapp-btn" title="WhatsApp Us">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">BA</div>
+                    <div class="logo-text">
+                        <h1>Bindhyachal Academy</h1>
+                        <p>Ranchi, Jharkhand</p>
+                    </div>
+                </a>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="admission.html" class="nav-link">Admission</a></li>
+                    <li><a href="scholarship.html" class="nav-link">Scholarship</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="admission.html#enroll" class="btn btn-primary nav-cta">Enroll Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Gallery Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content animate-fade-up">
+                <h1>Our <span class="">Gallery</span></h1>
+                <p>Capturing moments of learning, growth, and success</p>
+            </div>
+        </div>
+        <div class="page-hero-wave"></div>
+    </section>
+
+    <!-- Gallery Tabs -->
+    <section class="section gallery-tabs">
+        <div class="container">
+            <div class="gallery-filter animate-fade-up">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="campus">Campus & Classrooms</button>
+                <button class="filter-btn" data-filter="students">Students</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="achievements">Achievements</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="section gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Campus & Classrooms -->
+                <div class="gallery-item campus animate-slide-up">
+                    <div class="gallery-img">
+                        <img src="https://shorturl.at/719dr" alt="Modern Classroom at Bindhyachal Academy" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Modern Classroom</h3>
+                                <p>AC classrooms with smart boards and comfortable seating</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item campus animate-slide-up" style="animation-delay: 0.1s;">
+                    <div class="gallery-img">
+                        <img src="https://shorturl.at/fxhcO" alt="Library at Bindhyachal Academy" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Well-Stocked Library</h3>
+                                <p>Reference books, journals, and study materials</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item campus animate-slide-up" style="animation-delay: 0.2s;">
+                    <div class="gallery-img">
+                        <img src="https://shorturl.at/RKKHZ" alt="Science Lab at Bindhyachal Academy" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Science Laboratory</h3>
+                                <p>Fully equipped lab for practical experiments</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Students -->
+                <div class="gallery-item students animate-slide-up" style="animation-delay: 0.3s;">
+                    <div class="gallery-img">
+                        <img src="https://bit.ly/3NxopP6" alt="Students in Classroom" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Interactive Learning</h3>
+                                <p>Students engaged in classroom discussions</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item students animate-slide-up" style="animation-delay: 0.4s;">
+                    <div class="gallery-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipM3dD38TAxYGNOlcwxHdtvcsf7-llIx9M7W8zk=s1360-w1360-h1020-rw" alt="Group Study Session" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Group Study</h3>
+                                <p>Collaborative learning in our study halls</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item students animate-slide-up" style="animation-delay: 0.5s;">
+                    <div class="gallery-img">
+                        <img src="http://bit.ly/4r5rOmq" alt="Doubt Clearing Session" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Doubt Clearing</h3>
+                                <p>One-on-one doubt sessions with faculty</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Events -->
+                <div class="gallery-item events animate-slide-up" style="animation-delay: 0.6s;">
+                    <div class="gallery-img">
+                        <img src="https://bit.ly/4r4ystd" alt="Annual Function" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Annual Function</h3>
+                                <p>Cultural events and celebrations</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item events animate-slide-up" style="animation-delay: 0.7s;">
+                    <div class="gallery-img">
+                        <img src="https://bit.ly/4sMXkY5" alt="Seminar Session" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Guest Lectures</h3>
+                                <p>Expert seminars and career guidance sessions</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item events animate-slide-up" style="animation-delay: 0.8s;">
+                    <div class="gallery-img">
+                        <img src="https://bit.ly/4t89gEa" alt="Parent-Teacher Meeting" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Parent-Teacher Meeting</h3>
+                                <p>Regular interactions for student progress tracking</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Achievements -->
+                <div class="gallery-item achievements animate-slide-up" style="animation-delay: 0.9s;">
+                    <div class="gallery-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw636opUF1opTdfOvnWWTwwTiVLgesadOLb88AMWH_x59SkbDzODrkDwG5tuLJDFzJLRdhehUGl2dCWO-nmrUCO_hW7frIaZ_0sRiQcWnp8zTzg_g_EKmxifsqoFueBQW8AxeP0=s1360-w1360-h1020-rw" alt="Toppers Celebration" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Toppers Celebration</h3>
+                                <p>Recognizing academic excellence</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item achievements animate-slide-up" style="animation-delay: 1.0s;">
+                    <div class="gallery-img">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwoAowFQ9A4-1A-Z_MiiQmGDFtL_pwZQ1Q_bPbDVk40dJK8aAw5zFIoLxROXu0HSM5N0DzebysVRP8isb7sB8R1jrsVhE8IHzc8xS6jYklB0GwcMc7B8xLuPzVcOJ0XkkpD8luv5Q=s1360-w1360-h1020-rw" alt="Scholarship Award Ceremony" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Scholarship Award</h3>
+                                <p>Merit-based scholarships distribution</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item achievements animate-slide-up" style="animation-delay: 1.1s;">
+                    <div class="gallery-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipP2y3lnLAitkIil-Wf-D4T5dMER92ON3y-qkqQ=s1360-w1360-h1020-rw" alt="Certificate Distribution" class="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-text">
+                                <h3>Certificate Distribution</h3>
+                                <p>Recognizing student achievements</p>
+                            </div>
+                            <button class="gallery-view">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-load-more animate-fade-up">
+                <button class="btn btn-outline" id="loadMore">Load More Photos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav prev" id="lightboxPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-nav next" id="lightboxNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="lightbox-img-container">
+                <img id="lightboxImg" src="" alt="">
+                <div class="lightbox-caption">
+                    <h3 id="lightboxTitle"></h3>
+                    <p id="lightboxDesc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon">BA</div>
+                        <div class="logo-text">
+                            <h3>Bindhyachal Academy</h3>
+                            <p>Ranchi, Jharkhand</p>
+                        </div>
+                    </a>
+                    <p class="footer-about">Premier coaching institute in Ranchi providing quality education for Classes VI-XII, IIT-JEE, NEET, and AIIMS with experienced faculties and excellent results.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="scholarship.html">Scholarship</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="admission.html#pre-foundation">Pre-Foundation (VI-X)</a></li>
+                        <li><a href="admission.html#foundation">Foundation (XI-XII)</a></li>
+                        <li><a href="admission.html#target">IIT-JEE / NEET</a></li>
+                        <li><a href="admission.html#target">Medical (AIIMS)</a></li>
+                        <li><a href="scholarship.html">Scholarship Test</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Bindhyachal Academy, Lalpur, Ranchi, Jharkhand - 834001</li>
+                        <li><i class="fas fa-phone"></i> +91 76543 21098</li>
+                        <li><i class="fas fa-envelope"></i> info@bindhyachalacademy.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bindhyachal Academy, Ranchi. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for students' success</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
